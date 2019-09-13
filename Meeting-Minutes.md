@@ -1,4 +1,12 @@
-this is the meeting minutes
+To keep the project's progress in check, we conduct meetings every week over a period of roughly 9 weeks to discuss what we have done and what we should do. We also created documentation to each meeting minutes as provided in the links below. Both meeting minutes and stand-up meetings are made to keep track of what each team member has done and has to do for the following week. 
+
+Note: The contents of the documents are not completed until the completion of the project.
+
+Links:
+
+[Meeting Minutes (Google Drive Word Document)](https://drive.google.com/open?id=12BpfWTjQTkIvtAB50TAtP1Yh-Iknj9FT)
+
+[Stand-Up Meeting Minutes (Google Drive Word Document)](https://drive.google.com/open?id=1O1r76HByZwJloZ85Zl8RFs-Ob_Ga5PUk)
 
 [Trello Boad](https://trello.com/b/vEhDJkFG/healthcheckmd)
 
