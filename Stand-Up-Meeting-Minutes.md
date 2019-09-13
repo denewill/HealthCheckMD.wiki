@@ -1,1 +1,0 @@
-this is the standup meeting minutes
