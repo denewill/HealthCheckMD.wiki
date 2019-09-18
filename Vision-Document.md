@@ -72,26 +72,22 @@ The software development cycle we will follow is the Waterfall Model. The variou
 
 **10. Other Project Details**
 
-  **a. Team Makeup **
+a. Team Makeup
 
 Currently the team consists of four members in total; one product owner, one team leader, and two team members. This lineup is enough to develop the project over the period of time which has been agreed upon. More members are expected if the project is to be extended and the scope is to include a larger set of objective. Team members can resourced from the discussion page on Canvas or a third-party.
 
-**b. Budget Constraints**
+b. Budget Constraints
 
 The budget allocated for this project is set to a minimum as it is still in its early stages. With the funds available, the website is only able to handle a relatively small number of users at a time. If the website is to be exposed to a larger user-base, a larger budget will be needed for access to more resources to maintain the website. For now, the website will operate within its budget constraints of minimum unit of funds.
 
-**c. Communication Plans**
+c. Communication Plans
 
 Means of communication is always important in any group project. The current development team has established a communication channel via a Facebook Messenger group. Resources are shared through a Google Drive folder hosted by the team leader, in which team members can share their files in progress. Meetings are done weekly and Meeting Minutes are also uploaded into the Google Drive folder available for access to all team members to keep track of what needs to be done. Unless the project is to be expanded to suit a larger scale of operation, there is no need to move out of a free file hosting service like Google Drive.
 
-**d. Escalation Procedures**
+d. Escalation Procedures
 
 Should conflict arise between members of the development team, the first point of contact is the team leader. The team leader will attempt to resolve the conflict with any credible means possible, and if they are unable to do so, the team leader will report to the lab supervisor for further assistance. Problems with the resources used within the project are to be resolved individually before resorting to the appropriate expert of topic. There is to be little to no health hazards involved in this project.
 
-**e. Governance Strategy**
+e. Governance Strategy
 
 Standard policies and procedures in order to keep the progress of the project has been put in place within the initialization of the project. Rules such as deadlines to when allocated work has to be completed has been put in place along with rules for tardiness in weekly meetings. Meeting minutes are also used to establish clear roles and responsibilities of each member, in both long term and weekly terms. Management has been distributed equally so that each member has a fair amount of workload and control over the product, and should any disagreements about this arise, they would be resolved as any conflicts would. 
-
-
-
-
