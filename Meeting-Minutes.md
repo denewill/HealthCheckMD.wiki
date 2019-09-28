@@ -4,7 +4,7 @@ Note: The contents of the documents are not completed until the completion of th
 
 Links:
 
-[Meeting Minutes (Google Drive Word Document)](https://drive.google.com/open?id=12BpfWTjQTkIvtAB50TAtP1Yh-Iknj9FT)
+[Meeting Minutes (Google Drive Word Document)](https://drive.google.com/open?id=1hQ6T-CqPRj3CJAplm9oJXVY8TOAZp-cKv-O-r8RJDJQ)
 
 [Stand-Up Meeting Minutes (Google Drive Word Document)](https://drive.google.com/open?id=1O1r76HByZwJloZ85Zl8RFs-Ob_Ga5PUk)
 
