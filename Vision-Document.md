@@ -41,7 +41,7 @@ The project in its early stages is expected to span over a 9-week period. Within
 
 Below is a Gantt chart illustrating the schedule of progress the project is expected to follow:
 
-![Gantt Chart](https://user-images.githubusercontent.com/54159936/65171055-5ef6fe80-da8d-11e9-82d6-53ee9af0b13a.PNG)
+![chart](https://user-images.githubusercontent.com/54159936/65819051-3627f380-e25b-11e9-9bde-0a1fe8c26f1a.png)
 
 **7. Risks**
 
