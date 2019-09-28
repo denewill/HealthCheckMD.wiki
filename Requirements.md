@@ -1,1 +1,5 @@
-this is a list of requirements to be met
+**Requirements**
+
+**Main Page**
+
+1. Logos should appear in every page
