@@ -8,6 +8,8 @@ Links:
 
 [Stand-Up Meeting Minutes (Google Drive Word Document)](https://drive.google.com/open?id=1O1r76HByZwJloZ85Zl8RFs-Ob_Ga5PUk)
 
+[Bug Report (Google Drive Word Document)](https://drive.google.com/open?id=1YDIGTUUrSZ1Rm-6CiVgsQQ0h4LD9VsVK_7ZPlc1PnWs)
+
 [Trello Boad](https://trello.com/b/vEhDJkFG/healthcheckmd)
 
 [Toggl Team](https://toggl.com/app/team/3633662)
