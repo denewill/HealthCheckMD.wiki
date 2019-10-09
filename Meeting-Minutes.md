@@ -10,6 +10,4 @@ Links:
 
 [Bug Report (Google Drive Word Document)](https://drive.google.com/open?id=1YDIGTUUrSZ1Rm-6CiVgsQQ0h4LD9VsVK_7ZPlc1PnWs)
 
-[Trello Boad](https://trello.com/b/vEhDJkFG/healthcheckmd)
-
-[Toggl Team](https://toggl.com/app/team/3633662)
+[Trello Board](https://trello.com/b/vEhDJkFG/healthcheckmd)
